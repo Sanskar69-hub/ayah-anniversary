@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+<title>Sanskar & Ayah ♡</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Cormorant+Garamond:wght@500;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins', sans-serif;
+    background:
+    radial-gradient(circle at top left,#fff6f8,#f8f2ff,#fffaf5);
+    overflow-x:hidden;
+    color:#5d5d5d;
+}
+
+/* Floating hearts */
+.heart{
+    position:fixed;
+    bottom:-20px;
+    color:#f3b9cb;
+    opacity:.4;
+    animation:float linear infinite;
+    z-index:-1;
+}
+
+@keyframes float{
+    from{
+        transform:translateY(0);
+        opacity:0;
+    }
+    to{
+        transform:translateY(-120vh);
+        opacity:.7;
+    }
+}
+
+/* Hero */
+.hero{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:30px;
+}
+
+.hero-card{
+    width:100%;
+    max-width:950px;
+    text-align:center;
+    background:rgba(255,255,255,0.55);
+    backdrop-filter: blur(20px);
+    border:1px solid rgba(255,255,255,0.4);
+    border-radius:40px;
+    padding:60px 40px;
+    box-shadow:0 20px 50px rgba(0,0,0,0.08);
+}
+
+.small-text{
+    letter-spacing:3px;
+    color:#8f8396;
+    margin-bottom:15px;
+    font-size:0.9rem;
+}
+
+h1{
+    font-family:'Cormorant Garamond', serif;
+    font-size:5rem;
+    color:#695d73;
+    line-height:1;
+}
+
+.subtitle{
+    margin-top:20px;
+    font-size:1.1rem;
+    color:#85768d;
+}
+
+.love-text{
+    margin:35px auto;
+    line-height:2;
+    max-width:700px;
+    color:#726878;
+}
+
+.button-group{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:15px;
+    margin-top:25px;
+}
+
+button{
+    border:none;
+    padding:15px 30px;
+    border-radius:999px;
+    font-size:1rem;
+    cursor:pointer;
+    transition:0.3s ease;
+    font-family:'Poppins';
+}
+
+.music-btn{
+    background:#f8dbe5;
+    color:#6a5b73;
+}
+
+.secret-btn{
+    background:#ece2ff;
+    color:#6a5b73;
+}
+
+button:hover{
+    transform:translateY(-4px);
+}
+
+/* Secret box */
+.secret-message{
+    display:none;
+    margin-top:30px;
+    background:white;
+    padding:25px;
+    border-radius:25px;
+    color:#7a6581;
+    box-shadow:0 10px 30px rgba(0,0,0,0.08);
+    animation:fade .5s ease;
+}
+
+@keyframes fade{
+    from{
+        opacity:0;
+        transform:translateY(15px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* Sections */
+.section{
+    padding:100px 10%;
+    text-align:center;
+}
+
+.section h2{
+    font-family:'Cormorant Garamond', serif;
+    font-size:3.3rem;
+    color:#6d6076;
+    margin-bottom:15px;
+}
+
+.section p{
+    color:#83758d;
+}
+
+/* Memory cards */
+.memory-grid{
+    margin-top:45px;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:25px;
+}
+
+.memory-card{
+    height:320px;
+    border-radius:30px;
+    background:rgba(255,255,255,0.5);
+    backdrop-filter:blur(10px);
+    border:2px dashed #dbcdea;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:#9d8ea6;
+    transition:0.3s ease;
+}
+
+.memory-card:hover{
+    transform:translateY(-8px);
+}
+
+/* Love note */
+.note-box{
+    margin-top:40px;
+    background:rgba(255,255,255,0.6);
+    padding:45px;
+    border-radius:35px;
+    box-shadow:0 10px 40px rgba(0,0,0,0.06);
+}
+
+.note-box p{
+    line-height:2;
+}
+
+/* Footer */
+.footer{
+    text-align:center;
+    padding:100px 20px;
+}
+
+.footer h3{
+    font-family:'Cormorant Garamond', serif;
+    font-size:2.8rem;
+    color:#66596f;
+}
+
+.footer p{
+    margin-top:10px;
+    color:#8b7c93;
+}
+
+@media(max-width:768px){
+
+    h1{
+        font-size:3rem;
+    }
+
+    .hero-card{
+        padding:40px 25px;
+    }
+
+    .section h2{
+        font-size:2.4rem;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<section class="hero">
+
+    <div class="hero-card">
+
+        <p class="small-text">
+            HAPPY 9TH MONTH ANNIVERSARY ✨
+        </p>
+
+        <h1>
+            Sanskar ♡ Ayah
+        </h1>
+
+        <p class="subtitle">
+            Nine months of love, memories, comfort & beautiful moments.
+        </p>
+
+        <p class="love-text">
+            Dear Ayah, <br><br>
+
+            Thank you for making ordinary days feel special.
+            Thank you for being my comfort, my happiness,
+            and my favorite person.
+
+            Every laugh, every memory, every little moment
+            with you means more than words can explain.
+
+            These 9 months have been so beautiful,
+            and I can't wait for more memories with you 🤍
+        </p>
+
+        <div class="button-group">
+
+            <button class="music-btn" onclick="playMusic()">
+                🎵 Play Date
+            </button>
+
+            <button class="secret-btn" onclick="showSecret()">
+                🔒 Secret Message
+            </button>
+
+        </div>
+
+        <div class="secret-message" id="secretMessage">
+            YAYAYAY WE HAVE A BABY NOW YAYAYAYAY
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- LOVE NOTE -->
+<section class="section">
+
+    <h2>9 Months With You</h2>
+
+    <div class="note-box">
+        <p>
+            9 months of love.  
+            9 months of random talks, cute moments,
+            caring for each other, and building memories.
+
+            Somehow, even after all this time,
+            you still make my heart feel soft.
+
+            Thank you for being part of my life, Ayah ♡
+        </p>
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+<section class="footer">
+
+    <h3>
+        Forever starts with little moments ✨
+    </h3>
+
+    <p>
+        Made with love by Sanskar for Ayah 🤍
+    </p>
+
+</section>
+
+<script>
+/* MUSIC BUTTON */
+function playMusic(){
+    window.open(
+        "https://youtu.be/WRz2MxhAdJo",
+        "_blank"
+    );
+}
+
+/* SECRET MESSAGE */
+function showSecret(){
+
+    let secret =
+    document.getElementById("secretMessage");
+
+    if(secret.style.display === "block"){
+        secret.style.display = "none";
+    } else {
+        secret.style.display = "block";
+    }
+}
+
+/* FLOATING HEARTS */
+for(let i = 0; i < 30; i++){
+
+    const heart =
+    document.createElement("div");
+
+    heart.classList.add("heart");
+    heart.innerHTML = "♡";
+
+    heart.style.left =
+    Math.random() * 100 + "vw";
+
+    heart.style.fontSize =
+    Math.random() * 20 + 12 + "px";
+
+    heart.style.animationDuration =
+    Math.random() * 8 + 8 + "s";
+
+    document.body.appendChild(heart);
+}
+</script>
+
+</body>
+</html>
